@@ -1,0 +1,5 @@
+# Asset credits
+
+- **JG banner and technology labels.** Original artwork for this profile. Microsoft product names are used to identify technologies. The labels use original typography and shapes. Microsoft and its product names are trademarks of the Microsoft group of companies. See [Microsoft Trademark and Brand Guidelines](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks) and the [Power Platform icon terms](https://learn.microsoft.com/en-us/power-platform/guidance/icons).
+- **JavaScript community logo.** The local SVG was reused from the portfolio and comes from [Devicon](https://github.com/devicons/devicon), licensed under MIT. See the [local Devicon license](DEVICON-LICENSE.txt) and the [upstream community logo](https://github.com/voodootikigod/logo.js), also distributed under MIT.
+- **Git logo.** Jason Long, [Git Logo Downloads](https://git-scm.com/community/logos), licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). The local SVG is reused from the portfolio and retains its original colors and shape.

@@ -1,18 +1,45 @@
--👋 Hi, I’m @JGabriel1804
+![JG — Engineering Solutions](assets/jg-banner.svg)
 
--👀 I’m interested in software development, cloud computing, and artificial intelligence. I’m especially passionate about working with technologies that have real-world impact.
+# João Gabriel de Souza Oliveira
 
--🌱 I’m currently learning more about Microsoft Dynamics CRM development, as well as deepening my knowledge in cloud platforms like Azure and AWS.
+**Computer Engineer & Microsoft Dynamics 365 CRM Developer**
 
--💞️ I’m looking to collaborate on innovative projects involving automation, data analysis, or systems integration. I love solving complex problems and working as part of a team.
+> Engineer by education. Developer by profession. Problem solver by passion.
 
--📫 How to reach me: You can connect with me on LinkedIn linkedin.com/in/joãogabrielsouza1804 or email me at joaogabrieldesouzaoliveira@yahoo.com.br
+**[Explore my portfolio](https://portfolio-profissional-alpha-five.vercel.app/)** · **[Connect on LinkedIn](https://www.linkedin.com/in/jo%C3%A3ogabrielsouza1804/)**
 
--😄 Pronouns: he/him
+## About me
 
--⚡ Fun fact: I made it to the finals of a PagBank hackathon with a disruptive idea for the future of digital banking!
+I’m a computer engineer who loves technology and solving problems. I build enterprise solutions with Microsoft Dynamics 365 CRM and Power Platform, working on integrations, process automation, and business rules with C# and .NET.
 
-<!---
-JGabriel1804/JGabriel1804 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I like to understand how a product works, who uses it, and what the business needs before I start coding. That curiosity keeps me learning and helps me turn requirements into solutions that fit the way people work.
+
+## Technologies
+
+**CRM and automation**
+
+![Microsoft Dynamics 365](assets/tech/dynamics.svg) ![Microsoft Dataverse](assets/tech/dataverse.svg) ![Microsoft Power Platform](assets/tech/power-platform.svg) ![Power Apps](assets/tech/power-apps.svg) ![Power Automate](assets/tech/power-automate.svg)
+
+**Development and cloud**
+
+![C#](assets/tech/csharp.svg) ![.NET](assets/tech/dotnet.svg) ![Microsoft Azure](assets/tech/azure.svg)
+
+<img src="assets/tech/javascript.svg" height="23" alt=""> **JavaScript** · <img src="assets/tech/git.svg" height="23" alt=""> **Git**
+
+## AI as an ally, not a shortcut.
+
+I’m an AI enthusiast. I use AI to explore ideas, support technical analysis, and improve productivity. I verify what it produces, protect sensitive information, and stay responsible for the decisions and code I deliver.
+
+## Education
+
+- **MBA in Software Engineering** — UTFPR · In progress
+- **Postgraduate in Software Engineering** — Faculdade Líbano · Completed
+- **Bachelor's Degree in Computer Engineering** — FMU · Completed in 2025
+
+## Highlight
+
+**Finalist in a PagBank hackathon.**
+
+## Contact
+
+**[Professional portfolio](https://portfolio-profissional-alpha-five.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/jo%C3%A3ogabrielsouza1804/)**
