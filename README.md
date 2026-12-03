@@ -44,6 +44,8 @@ I’m an AI enthusiast. I use AI to explore ideas, support technical analysis, a
 
 **[Dynamics 365 Plugin Toolkit](https://github.com/JGabriel1804/dynamics365-plugin-toolkit)** — C# examples for Dataverse plug-in stages, proposal approval and SDK queries. Built and tested locally with simulated SDK services. Validation in a real Dataverse environment is pending.
 
+**[Dataverse Schema Watcher](https://github.com/JGabriel1804/dataverse-schema-watcher)** — A .NET 8 CLI for comparing scoped Dataverse metadata snapshots and exporting schema changes as JSON. The offline demo and tests have been validated locally. Live Dataverse validation is pending.
+
 ## Contact
 
 **[Professional portfolio](https://portfolio-profissional-alpha-five.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/jo%C3%A3ogabrielsouza1804/)**
