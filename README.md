@@ -40,6 +40,10 @@ I’m an AI enthusiast. I use AI to explore ideas, support technical analysis, a
 
 **Finalist in a PagBank hackathon.**
 
+## Featured Projects
+
+**[Dynamics 365 Plugin Toolkit](https://github.com/JGabriel1804/dynamics365-plugin-toolkit)** — C# examples for Dataverse plug-in stages, proposal approval and SDK queries. Built and tested locally with simulated SDK services. Validation in a real Dataverse environment is pending.
+
 ## Contact
 
 **[Professional portfolio](https://portfolio-profissional-alpha-five.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/jo%C3%A3ogabrielsouza1804/)**
